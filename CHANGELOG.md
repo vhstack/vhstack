@@ -8,6 +8,23 @@ Für eine Konfigurationssammlung gilt:
 - **minor** — neue Funktionen, abwärtskompatibel
 - **patch** — Fehlerbehebungen, Feinschliff
 
+## [1.0.3] — 2026-11-29
+
+### Komponenten zum Zeitpunkt des Release
+
+| Komponente | Version |
+| ---------- | ------- |
+| nvimpp     | v1.6.1  |
+| tmuxpp     | v1.3.1  |
+| termpp     | v1.5.0  |
+
+### Behoben
+
+- `install.sh`: warnt bei Neovim < 0.10, das nvimpp nicht mehr unterstützt
+  (z. B. 0.9.5 aus apt unter Ubuntu 24.04)
+- Dokumentation: Neovim über das offizielle Release nach `~/.local/opt`
+  statt `apt install neovim` — in README und INSTALL, allen drei Sprachen
+
 ## [1.0.2] — 2026-09-04
 
 Wartungsrelease ohne funktionale Änderung an Installation oder Update.

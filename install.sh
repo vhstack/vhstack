@@ -24,7 +24,7 @@
 #
 # Requirements: git, curl — tmux and nvim should be installed, e.g.:
 #
-#   sudo apt install tmux neovim ripgrep clangd   # Debian/Ubuntu
+#   sudo apt install tmux ripgrep clangd          # Debian/Ubuntu, Neovim >= 0.10 see INSTALL.md
 #   brew install tmux neovim ripgrep llvm         # macOS
 #
 # After the installation start a new shell session (or `source ~/.bashrc`),
@@ -120,6 +120,13 @@ main() {
     warn "not installed:$missing — configs are set up anyway, active once installed"
   else
     ok "git, curl, tmux, nvim found"
+  fi
+  # nvimpp braucht Neovim >= 0.10 (Ubuntu 24.04 liefert per apt 0.9.5)
+  if command -v nvim &>/dev/null; then
+    nvim_ver=$(nvim --version 2>/dev/null | head -1 | grep -oE '[0-9]+\.[0-9]+\.[0-9]+')
+    if [ -n "$nvim_ver" ] && [ "$(printf '%s\n' 0.10.0 "$nvim_ver" | sort -V | head -1)" != 0.10.0 ]; then
+      warn "nvim $nvim_ver is too old — nvimpp needs >= 0.10, see INSTALL.md for the official release"
+    fi
   fi
 
   # --- 1. Prompt: Oh My Posh + vhstack theme (termpp) -------------------------

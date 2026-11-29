@@ -48,7 +48,11 @@ Requirements: `git` and `curl`; `tmux` and `nvim` should be installed:
 
 ```bash
 sudo apt update
-sudo apt install tmux neovim unzip ripgrep clangd   # Debian/Ubuntu
+sudo apt install tmux unzip ripgrep clangd           # Debian/Ubuntu
+# Neovim >= 0.10: apt often ships too old versions (Ubuntu 24.04: 0.9.5)
+mkdir -p ~/.local/opt ~/.local/bin
+curl -L https://github.com/neovim/neovim/releases/latest/download/nvim-linux-x86_64.tar.gz | tar xz -C ~/.local/opt
+ln -sf ~/.local/opt/nvim-linux-x86_64/bin/nvim ~/.local/bin/nvim
 brew install tmux neovim ripgrep llvm               # macOS
 ```
 
