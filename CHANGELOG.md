@@ -8,12 +8,13 @@ Für eine Konfigurationssammlung gilt:
 - **minor** — neue Funktionen, abwärtskompatibel
 - **patch** — Fehlerbehebungen, Feinschliff
 
-## [1.0.3] — 2026-11-29
+## [1.0.4] — 2026-11-29
 
 ### Komponenten zum Zeitpunkt des Release
 
 | Komponente | Version |
 | ---------- | ------- |
+<<<<<<< HEAD
 | nvimpp     | v1.6.1  |
 | tmuxpp     | v1.3.1  |
 | termpp     | v1.5.0  |
@@ -24,6 +25,19 @@ Für eine Konfigurationssammlung gilt:
   (z. B. 0.9.5 aus apt unter Ubuntu 24.04)
 - Dokumentation: Neovim über das offizielle Release nach `~/.local/opt`
   statt `apt install neovim` — in README und INSTALL, allen drei Sprachen
+=======
+| nvimpp     | v1.5.5  |
+| tmuxpp     | v1.3.2  |
+| termpp     | v1.6.0  |
+
+## [1.0.3] — 2026-11-12
+
+### Geändert
+
+- `install.sh` und `vhstack-update` räumen alte Backups auf: Das älteste
+  (Stand vor vhstack) und die drei neuesten `~/.vhstack-backup-*` bleiben,
+  ältere werden gelöscht.
+>>>>>>> 299229d7fbfc3f4560fc468460248d609dc5a3d6
 
 ## [1.0.2] — 2026-09-04
 
@@ -93,6 +107,7 @@ Zeitpunkt des Release, sie legt ihn nicht fest.
 
 Vor diesem Tag wurde nicht versioniert.
 
+[1.0.3]: https://github.com/vhstack/vhstack/releases/tag/v1.0.3
 [1.0.2]: https://github.com/vhstack/vhstack/releases/tag/v1.0.2
 [1.0.1]: https://github.com/vhstack/vhstack/releases/tag/v1.0.1
 [1.0.0]: https://github.com/vhstack/vhstack/releases/tag/v1.0.0
